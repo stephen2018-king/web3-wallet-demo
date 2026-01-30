@@ -4,7 +4,25 @@
   <title>Web3 Wallet Demo</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body<div class="card">
+  <h2>NovaDAO</h2>
+  <p class="tagline">Decentralized Governance for the Future</p>
+
+  <p class="label">Members</p>
+  <p class="value">1,284</p>
+
+  <p class="label">Treasury</p>
+  <p class="value">245 ETH</p>
+
+  <p class="label">Proposal Status</p>
+  <p class="value green">Active</p>
+
+  <p class="label">Wallet Status</p>
+  <p id="status" class="value red">Not Connected</p>
+
+  <button onclick="connectWallet()">Join DAO</button>
+  <button class="danger" onclick="disconnectWallet()">Leave DAO</button>
+</div>
 
 <div class="card">
   <h2>Web3 Wallet Dashboard</h2>
