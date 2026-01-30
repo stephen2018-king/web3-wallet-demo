@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Web3 Wallet Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <h2>Web3 Wallet Dashboard</h2>
+
+  <p class="label">Status:</p>
+  <p id="status" class="value red">Not Connected</p>
+
+  <p class="label">Wallet:</p>
+  <p id="address" class="value">---</p>
+
+  <p class="label">Network:</p>
+  <p id="network" class="value">---</p>
+
+  <p class="label">Token Balance:</p>
+  <p id="balance" class="value">---</p>
+
+  <button onclick="connectWallet()">Connect Wallet</button>
+  <button class="danger" onclick="disconnectWallet()">Disconnect</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
